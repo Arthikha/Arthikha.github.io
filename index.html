@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arthikha Sooriyakumar | Profile</title>
-<meta name="description" content="Personal profile: about, education, awards, certifications and projects.">
+<meta name="description" content="Personal profile: about, education, experience, projects, publications, skills, awards, certifications and volunteering.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -104,6 +104,14 @@
   @media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }
   h3.group { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 12px; }
 
+  /* Skills */
+  .skill-row { display: grid; grid-template-columns: 190px 1fr; gap: 6px 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .skill-row:last-child { border-bottom: 0; }
+  .skill-row dt { font-weight: 600; font-size: 14px; }
+  .skill-row dd { margin: 0; color: var(--muted); font-size: 15px; }
+  dl.skills { margin: 0; }
+  @media (max-width: 600px) { .skill-row { grid-template-columns: 1fr; } }
+
   /* Expandable projects */
   .projects { display: grid; gap: 14px; }
   .project {
@@ -150,15 +158,19 @@
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
-      <li><a href="#awards">Awards</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#volunteering">Volunteering</a></li>
     </ul>
   </div>
 </nav>
 
 <main id="top">
 
-  <!-- ========== HERO: edit your name, role and links ========== -->
+  <!-- ========== HERO ========== -->
   <header class="hero">
     <div class="avatar">
       <img src="photo.jpg" alt="Arthikha Sooriyakumar">
@@ -186,10 +198,17 @@
       <p>I aim to further develop my skills through R\&D and I would love to contribute to 
         projects in robotics, embedded systems and computer vision.</p>
       <div class="chips">
-        <span class="chip">Teamwork</span>
-        <span class="chip">Communication Skills</span>
-        <span class="chip">Project Management and Leadership</span>
-        <span class="chip">Critical Thinking</span>
+        <span class="chip">Robotics &amp; Automation</span>
+        <span class="chip">Computer Vision</span>
+        <span class="chip">Embedded Systems</span>
+        <span class="chip">IoT</span>
+      </div>
+      <h3 class="group" style="margin-top:22px">Hobbies</h3>
+      <div class="chips" style="margin-top:0">
+        <span class="chip">Music &amp; Violin</span>
+        <span class="chip">Photography</span>
+        <span class="chip">Photo &amp; Video Editing</span>
+        <span class="chip">Graphic Design</span>
       </div>
     </div>
   </section>
@@ -209,7 +228,8 @@
       <div class="card item">
         <div>
           <h3>High School</h3>
-          <p class="sub">J/Vembadi Girls' High School </p> <p>G.C.E A/L 2021(/2022): 3A</p>
+          <p class="sub">J/Vembadi Girls' High School </p> 
+          <p>G.C.E A/L 2021(/2022): 3A</p>
           <p>G.C.E O/L 2018: 9A</p>
         </div>
         <span class="date">2013 – 2022</span>
@@ -217,40 +237,28 @@
     </div>
   </section>
 
-  <!-- ========== AWARDS & CERTIFICATIONS ========== -->
-  <section id="awards">
-    <h2>Awards &amp; certifications</h2>
-    <div class="two-col">
-      <div>
-        <h3 class="group">Awards</h3>
-        <div class="list">
-          <div class="card item">
-            <div><h3>Award Name</h3><p class="sub">Awarding body</p></div>
-            <span class="date">2025</span>
-          </div>
-          <div class="card item">
-            <div><h3>Another Award</h3><p class="sub">Awarding body</p></div>
-            <span class="date">2024</span>
-          </div>
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="list">
+      <div class="card item">
+        <div>
+          <h3>Intern</h3>
+          <p class="sub">Limecode Labs</p>
         </div>
+        <span class="date">Dec 2025 – May 2026</span>
       </div>
-      <div>
-        <h3 class="group">Certifications</h3>
-        <div class="list">
-          <div class="card item">
-            <div><h3>Certification Name</h3><p class="sub">Issuer · <a href="#" target="_blank" rel="noopener">Verify</a></p></div>
-            <span class="date">2025</span>
-          </div>
-          <div class="card item">
-            <div><h3>Another Certification</h3><p class="sub">Issuer</p></div>
-            <span class="date">2024</span>
-          </div>
+      <div class="card item">
+        <div>
+          <h3>Teaching Assistant (Computer Architecture)</h3>
+          <p class="sub">University of Moratuwa</p>
         </div>
+        <span class="date">Jul 2026 – Dec 2026</span>
       </div>
     </div>
   </section>
 
-  <!-- ========== PROJECTS (click to expand) ========== -->
+  <!-- ========== PROJECTS ========== -->
   <section id="projects">
     <h2>Projects</h2>
     <div class="projects">
@@ -258,26 +266,20 @@
       <article class="project">
         <button class="project-head" aria-expanded="false" aria-controls="p1">
           <div>
-            <h3>Project One</h3>
-            <p class="tagline">One-line summary of what it does</p>
+            <h3>Digital Twin-Based Navigation and Localization for UAVs in GPS-Denied Environments</h3>
+            <p class="tagline">May 2026 – Present · Ongoing</p>
           </div>
           <span class="chev" aria-hidden="true">▾</span>
         </button>
         <div class="project-body" id="p1" role="region">
           <div>
             <div class="project-content">
-              <p>Describe the project: the problem it solves, who it is for, and what you personally built.</p>
               <ul>
-                <li>Key feature or achievement</li>
-                <li>Another feature or measurable result</li>
-                <li>What you learned</li>
+                <li>Developing a digital twin-based navigation framework for UAV drift correction in GPS-denied environments using point clouds.</li>
+                <li>Currently conducting experiments on registration and initial pose estimation.</li>
               </ul>
-              <div class="chips" style="margin:0 0 16px">
-                <span class="chip">Python</span><span class="chip">React</span><span class="chip">PostgreSQL</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/your-username/project-one" target="_blank" rel="noopener">Source code ↗</a>
-                <a href="#" target="_blank" rel="noopener">Live demo ↗</a>
+              <div class="chips" style="margin:0">
+                <span class="chip">ROS</span><span class="chip">Ubuntu</span><span class="chip">Python</span><span class="chip">C++</span><span class="chip">Open3D</span><span class="chip">PCL</span><span class="chip">RViz</span>
               </div>
             </div>
           </div>
@@ -287,24 +289,20 @@
       <article class="project">
         <button class="project-head" aria-expanded="false" aria-controls="p2">
           <div>
-            <h3>Project Two</h3>
-            <p class="tagline">One-line summary of what it does</p>
+            <h3>Optical Flow Engine for Drift Compensation</h3>
+            <p class="tagline">Jul 2026 – Nov 2026</p>
           </div>
           <span class="chev" aria-hidden="true">▾</span>
         </button>
         <div class="project-body" id="p2" role="region">
           <div>
             <div class="project-content">
-              <p>Explain the goal, your role, and the outcome. Mention whether it was a team or solo effort.</p>
               <ul>
-                <li>Highlight one</li>
-                <li>Highlight two</li>
+                <li>Implemented a hardware-accelerated optical flow engine on an FPGA to estimate inter-frame motion using Lucas–Kanade and Sobel edge detection.</li>
+                <li><strong>Contribution:</strong> Hardware integration, real-time camera interfacing, UART-based data communication, and on-board validation using the Nexys A7 FPGA development board.</li>
               </ul>
-              <div class="chips" style="margin:0 0 16px">
-                <span class="chip">Java</span><span class="chip">Spring Boot</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/your-username/project-two" target="_blank" rel="noopener">Source code ↗</a>
+              <div class="chips" style="margin:0">
+                <span class="chip">Xilinx Nexys (FPGA)</span><span class="chip">SystemVerilog</span><span class="chip">UART</span>
               </div>
             </div>
           </div>
@@ -314,17 +312,127 @@
       <article class="project">
         <button class="project-head" aria-expanded="false" aria-controls="p3">
           <div>
-            <h3>Project Three</h3>
-            <p class="tagline">One-line summary of what it does</p>
+            <h3>Illegal Overtaking Detection</h3>
+            <p class="tagline">Jan 2026 – Apr 2026</p>
           </div>
           <span class="chev" aria-hidden="true">▾</span>
         </button>
         <div class="project-body" id="p3" role="region">
           <div>
             <div class="project-content">
-              <p>Copy this block to add more projects. Each one expands and collapses independently.</p>
+              <ul>
+                <li>A modular system that identifies illegal overtaking and parking through an interactive dashboard.</li>
+                <li><strong>Contribution:</strong> Developed zone-based detection logic, calibration logic and the interactive dashboard. Helped with code refactoring and version control for the modularized system.</li>
+              </ul>
+              <div class="chips" style="margin:0 0 16px">
+                <span class="chip">Python</span><span class="chip">uv</span><span class="chip">YOLOv8n</span><span class="chip">OpenCV</span><span class="chip">supervision</span><span class="chip">ByteTrack</span><span class="chip">Ruff</span><span class="chip">Gradio</span>
+              </div>
               <div class="project-links">
-                <a href="https://github.com/your-username/project-three" target="_blank" rel="noopener">Source code ↗</a>
+                <a href="https://github.com/Arthikha/Double-line-crossing-detection" target="_blank" rel="noopener">Source code ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <button class="project-head" aria-expanded="false" aria-controls="p4">
+          <div>
+            <h3>IoTea: Tea Withering Assistant</h3>
+            <p class="tagline">Jan 2026 – Apr 2026</p>
+          </div>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="project-body" id="p4" role="region">
+          <div>
+            <div class="project-content">
+              <ul>
+                <li>An AIoT-based decision support system that assists tea withering by monitoring environmental conditions.</li>
+                <li><strong>Contribution:</strong> Conducted the literature review and helped design the system architecture. Used MQTT connections and responsive dashboards with cloud integration.</li>
+              </ul>
+              <div class="chips" style="margin:0 0 16px">
+                <span class="chip">React (Vite)</span><span class="chip">Next.js</span><span class="chip">Tailwind CSS</span><span class="chip">AWS IoT Core</span><span class="chip">AWS Lambda</span><span class="chip">API Gateway</span><span class="chip">DynamoDB</span><span class="chip">S3</span><span class="chip">MQTT</span><span class="chip">ESP32</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Arthikha/IoTea-project" target="_blank" rel="noopener">Source code ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <button class="project-head" aria-expanded="false" aria-controls="p5">
+          <div>
+            <h3>CTS-Guard: Carpal Tunnel Syndrome Prevention Device</h3>
+            <p class="tagline">Jul 2025 – Nov 2025 · Individual project (Semester 5)</p>
+          </div>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="project-body" id="p5" role="region">
+          <div>
+            <div class="project-content">
+              <ul>
+                <li>An IoT-based wearable device designed to prevent Carpal Tunnel Syndrome in its early stages by monitoring wrist and finger movements.</li>
+                <li>Published a research paper at ERU Symposium 2025 (see <a href="#publications">Publications</a>).</li>
+              </ul>
+              <div class="chips" style="margin:0 0 16px">
+                <span class="chip">C++</span><span class="chip">BLE</span><span class="chip">WiFi</span><span class="chip">I2C</span><span class="chip">ESP32-C3</span><span class="chip">Flutter</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Arthikha/CTS-Guard" target="_blank" rel="noopener">Source code ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <button class="project-head" aria-expanded="false" aria-controls="p6">
+          <div>
+            <h3>SportsHive: Sports Booking Platform</h3>
+            <p class="tagline">Apr 2025</p>
+          </div>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="project-body" id="p6" role="region">
+          <div>
+            <div class="project-content">
+              <ul>
+                <li>A full-stack sports platform enabling users to book grounds, register for academies, hire coaches, and join sports communities.</li>
+                <li><strong>Contribution:</strong> Implemented the web modules for academy registration, booking and online payment.</li>
+              </ul>
+              <div class="chips" style="margin:0 0 16px">
+                <span class="chip">MongoDB Atlas</span><span class="chip">Express.js</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Tailwind CSS</span><span class="chip">JWT</span><span class="chip">Cloudinary</span><span class="chip">Stripe</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/RahaviSiri/SpiritX_ImagineX" target="_blank" rel="noopener">Source code ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <button class="project-head" aria-expanded="false" aria-controls="p7">
+          <div>
+            <h3>Nano-Processor Design</h3>
+            <p class="tagline">May 2024 – Jun 2024</p>
+          </div>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="project-body" id="p7" role="region">
+          <div>
+            <div class="project-content">
+              <ul>
+                <li>A basic RISC-based nano-processor built on the BASYS3 FPGA using VHDL.</li>
+                <li><strong>Contribution:</strong> Designed and implemented the core architecture, including unit interconnections and control flow, and integrated a 7-segment display interface.</li>
+              </ul>
+              <div class="chips" style="margin:0 0 16px">
+                <span class="chip">VHDL</span><span class="chip">Xilinx Vivado</span><span class="chip">BASYS3 FPGA</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/suwasthi/Nano-Processor" target="_blank" rel="noopener">Source code ↗</a>
               </div>
             </div>
           </div>
@@ -333,10 +441,120 @@
 
     </div>
   </section>
+
+  <!-- ========== PUBLICATIONS ========== -->
+  <section id="publications">
+    <h2>Publications</h2>
+    <div class="card item">
+      <div>
+        <h3>CTS-Guard: A Wearable Smart Device for Prevention of Carpal Tunnel Syndrome</h3>
+        <p class="sub">Published in ERU Symposium 2025 · <a href="https://doi.org/10.31705/ERU.2025.34" target="_blank" rel="noopener">doi.org/10.31705/ERU.2025.34 ↗</a></p>
+      </div>
+      <span class="date">Dec 2025</span>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <dl class="skills">
+        <div class="skill-row"><dt>Programming languages</dt><dd>Python, C++, Java, JavaScript, TypeScript</dd></div>
+        <div class="skill-row"><dt>Hardware description</dt><dd>VHDL, SystemVerilog</dd></div>
+        <div class="skill-row"><dt>Frameworks</dt><dd>ROS, OpenCV, Gradio, React.js, Next.js, ESP32</dd></div>
+        <div class="skill-row"><dt>Tools &amp; services</dt><dd>GitHub, Xilinx Vivado, AWS, Docker, Google Colab, Mosquitto</dd></div>
+        <div class="skill-row"><dt>Soft skills</dt><dd>Teamwork, Communication Skills, Problem Solving, Leadership, Critical Thinking</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ========== AWARDS & CERTIFICATIONS ========== -->
+  <section id="awards">
+    <h2>Awards &amp; certifications</h2>
+    <div class="two-col">
+      <div>
+        <h3 class="group">Awards &amp; competitions</h3>
+        <div class="list">
+          <div class="card item">
+            <div><h3>SLIOT 2026 Open Category</h3><p class="sub">Participation Award (Final round)</p></div>
+            <span class="date">2026</span>
+          </div>
+          <div class="card item">
+            <div><h3>IEEEXtreme 19.0</h3><p class="sub">Participation Award</p></div>
+            <span class="date">2025</span>
+          </div>
+          <div class="card item">
+            <div><h3>SpiritX 2025, MoraSpirit</h3><p class="sub">Most Popular Idea Award (Final round)</p></div>
+            <span class="date">2025</span>
+          </div>
+          <div class="card item">
+            <div><h3>MoraXtreme 9.0, IEEE</h3><p class="sub">Participation Award</p></div>
+            <span class="date">2024</span>
+          </div>
+          <div class="card item">
+            <div><h3>Hackelite 1.0, IEEE Women in Engineering</h3><p class="sub">Participation Award</p></div>
+            <span class="date">2024</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 class="group">Certifications</h3>
+        <div class="list">
+          <div class="card item">
+            <div><h3>LSEG C++ Workshop</h3><p class="sub">Workshop certificate</p></div>
+            <span class="date">2026</span>
+          </div>
+          <div class="card item">
+            <div><h3>SQL (Advanced)</h3><p class="sub">HackerRank</p></div>
+            <span class="date">2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VOLUNTEERING ========== -->
+  <section id="volunteering">
+    <h2>Volunteering</h2>
+    <div class="list">
+      <div class="card item">
+        <div><h3>Volunteer</h3><p class="sub">SLIOT 2026, School Category Workshop</p></div>
+        <span class="date">Feb 2026</span>
+      </div>
+      <div class="card item">
+        <div><h3>IoT Workshop Facilitator (Team Member)</h3><p class="sub">St. Bridget's Convent</p></div>
+        <span class="date">Aug 2025</span>
+      </div>
+      <div class="card item">
+        <div><h3>Company Coordination and Finance Committee Member</h3><p class="sub">Rise Up Mora 2025 (IEEE Student Branch)</p></div>
+        <span class="date">May 2025 – Aug 2025</span>
+      </div>
+      <div class="card item">
+        <div><h3>Volunteer</h3><p class="sub">IESL RoboGames 2024</p></div>
+        <span class="date">Mar 2025</span>
+      </div>
+      <div class="card item">
+        <div><h3>Company Coordination Team Member</h3><p class="sub">CSE40 Career Fair</p></div>
+        <span class="date">Jan 2025</span>
+      </div>
+      <div class="card item">
+        <div><h3>Customer Relations Team Member, OGT and OGTe</h3><p class="sub">AIESEC</p></div>
+        <span class="date">Feb 2024 – Jul 2024</span>
+      </div>
+      <div class="card item">
+        <div><h3>Photography Pillar Member</h3><p class="sub">Mora Lenz</p></div>
+        <span class="date">Nov 2023 – Oct 2024</span>
+      </div>
+      <div class="card item">
+        <div><h3>IESL and IEEE Student Membership</h3><p class="sub">Professional memberships</p></div>
+        <span class="date">2025 – Present</span>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  © <span id="year"></span> Your Name · Built with plain HTML &amp; CSS
+  © <span id="year"></span> Arthikha Sooriyakumar · Built with plain HTML &amp; CSS
 </footer>
 
 <script>
